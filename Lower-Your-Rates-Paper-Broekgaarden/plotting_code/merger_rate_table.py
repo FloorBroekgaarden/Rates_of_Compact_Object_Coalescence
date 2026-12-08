@@ -410,10 +410,10 @@ def make_merger_rate_table(
   function fCls(m)      {{ return m >= 5 ? 'f-high' : m >= 2 ? 'f-mid' : 'f-low'; }}
   function fmt(v)       {{ return v >= 100 ? v.toFixed(0) : v >= 10 ? v.toFixed(1) : v.toFixed(2); }}
 
-  // Direction-independent factor label: "×138" for a reduction (from > to),
-  // ":10" for an increase (to > from). Magnitude is always >= 1.
+  // Direction-independent factor label: "↓138" for a reduction (from > to),
+  // "↑10" for an increase (to > from). Magnitude is always >= 1.
   function factorLabel(d) {{
-    const sym = d.factor >= 1 ? '×' : ':';
+    const sym = d.factor >= 1 ? '↓' : '↑';
     return sym + fmt(d.factor_mag);
   }}
 
