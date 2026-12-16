@@ -6,11 +6,11 @@ from IPython.display import display, HTML
 
 # ── Constants ────────────────────────────────────────────────────────────────
 LIMIT_GWTC5 = {
-    "BH-BH": 49.4,
+    "BH-BH": 38.0,
     "NS-BH": 32.8,
     "NS-NS": 154.7,
 }
-LIMIT_GWTC5_DEFAULT = 49.4
+LIMIT_GWTC5_DEFAULT = 38.0
 LIMIT_BOCO = 20.0
 
 PANEL_DISPLAY_NAMES = {

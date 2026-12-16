@@ -1,70 +1,70 @@
 study_key,label,code,from_submodel,to_submodel,parameter_family,parameter,travel_label,from_value,to_value,from_rate_Gpc3yr,to_rate_Gpc3yr,study_color_code,compact_object_type
-Olejak_2021_Startrack,Olejak et al. (2021),Startrack,M380.B,M480.B,mass transfer stability,CE_criterion,M380.B to M480.B,standard RLOF,revised CE,61.7,88.4,,BH-BH
-Olejak_2021_Startrack,Olejak et al. (2021),Startrack,M480.B,M481.B,mass transfer stability,MT_timescale_switch,M480.B to M481.B,no switch,switch added,88.4,17.9,,BH-BH
-Olejak_2021_Startrack,Olejak et al. (2021),Startrack,M380.B,M480.B,mass transfer stability,CE_criterion,M380.B to M480.B,standard RLOF,revised CE,13.1,15.6,,NS-BH
-Olejak_2021_Startrack,Olejak et al. (2021),Startrack,M480.B,M481.B,mass transfer stability,MT_timescale_switch,M480.B to M481.B,no switch,switch added,15.6,4.1,,NS-BH
-Olejak_2021_Startrack,Olejak et al. (2021),Startrack,M380.B,M480.B,mass transfer stability,CE_criterion,M380.B to M480.B,standard RLOF,revised CE,148.0,148.0,,NS-NS
-Olejak_2021_Startrack,Olejak et al. (2021),Startrack,M480.B,M481.B,mass transfer stability,MT_timescale_switch,M480.B to M481.B,no switch,switch added,148.0,322.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,1,2,remnant mass prescription,f_mix parameter,1 to 2,0.5,1.0,50.0,43.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,2,3,remnant mass prescription,f_mix parameter,2 to 3,1.0,4.0,43.0,46.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,4,5,remnant mass prescription,f_mix parameter,4 to 5,0.5,1.0,61.0,52.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,5,6,remnant mass prescription,f_mix parameter,5 to 6,1.0,4.0,52.0,58.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,7,8,remnant mass prescription,f_mix parameter,7 to 8,0.5,1.0,68.0,75.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,8,9,remnant mass prescription,f_mix parameter,8 to 9,1.0,4.0,75.0,87.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,10,11,remnant mass prescription,f_mix parameter,10 to 11,0.5,1.0,80.0,86.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,11,12,remnant mass prescription,f_mix parameter,11 to 12,1.0,4.0,86.0,102.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,1,4,remnant mass prescription,PSN limit mass,1 to 4,Revised,Strong,50.0,61.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,2,5,remnant mass prescription,PSN limit mass,2 to 5,Revised,Strong,43.0,52.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,3,6,remnant mass prescription,PSN limit mass,3 to 6,Revised,Strong,46.0,58.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,7,10,remnant mass prescription,PSN limit mass,7 to 10,Revised,Strong,68.0,80.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,8,11,remnant mass prescription,PSN limit mass,8 to 11,Revised,Strong,75.0,86.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,9,12,remnant mass prescription,PSN limit mass,9 to 12,Revised,Strong,87.0,102.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,1,7,other CE physics,CE treatment,1 to 7,Standard,Revised,50.0,68.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,2,8,other CE physics,CE treatment,2 to 8,Standard,Revised,43.0,75.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,3,9,other CE physics,CE treatment,3 to 9,Standard,Revised,46.0,87.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,4,10,other CE physics,CE treatment,4 to 10,Standard,Revised,61.0,80.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,5,11,other CE physics,CE treatment,5 to 11,Standard,Revised,52.0,86.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,6,12,other CE physics,CE treatment,6 to 12,Standard,Revised,58.0,102.0,,BH-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,1,2,remnant mass prescription,f_mix parameter,1 to 2,0.5,1.0,10.0,21.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,2,3,remnant mass prescription,f_mix parameter,2 to 3,1.0,4.0,21.0,23.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,4,5,remnant mass prescription,f_mix parameter,4 to 5,0.5,1.0,11.0,26.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,5,6,remnant mass prescription,f_mix parameter,5 to 6,1.0,4.0,26.0,27.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,7,8,remnant mass prescription,f_mix parameter,7 to 8,0.5,1.0,4.0,5.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,8,9,remnant mass prescription,f_mix parameter,8 to 9,1.0,4.0,5.0,6.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,10,11,remnant mass prescription,f_mix parameter,10 to 11,0.5,1.0,5.0,6.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,11,12,remnant mass prescription,f_mix parameter,11 to 12,1.0,4.0,6.0,7.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,1,4,remnant mass prescription,PSN limit mass,1 to 4,Revised,Strong,10.0,11.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,2,5,remnant mass prescription,PSN limit mass,2 to 5,Revised,Strong,21.0,26.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,3,6,remnant mass prescription,PSN limit mass,3 to 6,Revised,Strong,23.0,27.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,7,10,remnant mass prescription,PSN limit mass,7 to 10,Revised,Strong,4.0,5.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,8,11,remnant mass prescription,PSN limit mass,8 to 11,Revised,Strong,5.0,6.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,9,12,remnant mass prescription,PSN limit mass,9 to 12,Revised,Strong,6.0,7.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,1,7,other CE physics,CE treatment,1 to 7,Standard,Revised,10.0,4.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,2,8,other CE physics,CE treatment,2 to 8,Standard,Revised,21.0,5.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,3,9,other CE physics,CE treatment,3 to 9,Standard,Revised,23.0,6.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,4,10,other CE physics,CE treatment,4 to 10,Standard,Revised,11.0,5.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,5,11,other CE physics,CE treatment,5 to 11,Standard,Revised,26.0,6.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,6,12,other CE physics,CE treatment,6 to 12,Standard,Revised,27.0,7.0,,NS-BH
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,1,2,remnant mass prescription,f_mix parameter,1 to 2,0.5,1.0,129.0,119.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,2,3,remnant mass prescription,f_mix parameter,2 to 3,1.0,4.0,119.0,117.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,4,5,remnant mass prescription,f_mix parameter,4 to 5,0.5,1.0,155.0,134.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,5,6,remnant mass prescription,f_mix parameter,5 to 6,1.0,4.0,134.0,143.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,7,8,remnant mass prescription,f_mix parameter,7 to 8,0.5,1.0,124.0,116.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,8,9,remnant mass prescription,f_mix parameter,8 to 9,1.0,4.0,116.0,122.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,10,11,remnant mass prescription,f_mix parameter,10 to 11,0.5,1.0,154.0,138.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,11,12,remnant mass prescription,f_mix parameter,11 to 12,1.0,4.0,138.0,144.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,1,4,remnant mass prescription,PSN limit mass,1 to 4,Revised,Strong,129.0,155.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,2,5,remnant mass prescription,PSN limit mass,2 to 5,Revised,Strong,119.0,134.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,3,6,remnant mass prescription,PSN limit mass,3 to 6,Revised,Strong,117.0,143.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,7,10,remnant mass prescription,PSN limit mass,7 to 10,Revised,Strong,124.0,154.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,8,11,remnant mass prescription,PSN limit mass,8 to 11,Revised,Strong,116.0,138.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,9,12,remnant mass prescription,PSN limit mass,9 to 12,Revised,Strong,122.0,144.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,1,7,other CE physics,CE treatment,1 to 7,Standard,Revised,129.0,124.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,2,8,other CE physics,CE treatment,2 to 8,Standard,Revised,119.0,116.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,3,9,other CE physics,CE treatment,3 to 9,Standard,Revised,117.0,122.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,4,10,other CE physics,CE treatment,4 to 10,Standard,Revised,155.0,154.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,5,11,other CE physics,CE treatment,5 to 11,Standard,Revised,134.0,138.0,,NS-NS
-Olejak_2022_Startrack,Olejak et al. (2022),Startrack,6,12,other CE physics,CE treatment,6 to 12,Standard,Revised,143.0,144.0,,NS-NS
+Olejak_2021_Startrack,Olejak et al. (2021),StarTrack,M380.B,M480.B,mass transfer stability,CE_criterion,M380.B to M480.B,standard RLOF,revised CE,61.7,88.4,,BH-BH
+Olejak_2021_Startrack,Olejak et al. (2021),StarTrack,M480.B,M481.B,mass transfer stability,MT_timescale_switch,M480.B to M481.B,no switch,switch added,88.4,17.9,,BH-BH
+Olejak_2021_Startrack,Olejak et al. (2021),StarTrack,M380.B,M480.B,mass transfer stability,CE_criterion,M380.B to M480.B,standard RLOF,revised CE,13.1,15.6,,NS-BH
+Olejak_2021_Startrack,Olejak et al. (2021),StarTrack,M480.B,M481.B,mass transfer stability,MT_timescale_switch,M480.B to M481.B,no switch,switch added,15.6,4.1,,NS-BH
+Olejak_2021_Startrack,Olejak et al. (2021),StarTrack,M380.B,M480.B,mass transfer stability,CE_criterion,M380.B to M480.B,standard RLOF,revised CE,148.0,148.0,,NS-NS
+Olejak_2021_Startrack,Olejak et al. (2021),StarTrack,M480.B,M481.B,mass transfer stability,MT_timescale_switch,M480.B to M481.B,no switch,switch added,148.0,322.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,1,2,remnant mass prescription,f_mix parameter,1 to 2,0.5,1.0,50.0,43.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,2,3,remnant mass prescription,f_mix parameter,2 to 3,1.0,4.0,43.0,46.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,4,5,remnant mass prescription,f_mix parameter,4 to 5,0.5,1.0,61.0,52.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,5,6,remnant mass prescription,f_mix parameter,5 to 6,1.0,4.0,52.0,58.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,7,8,remnant mass prescription,f_mix parameter,7 to 8,0.5,1.0,68.0,75.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,8,9,remnant mass prescription,f_mix parameter,8 to 9,1.0,4.0,75.0,87.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,10,11,remnant mass prescription,f_mix parameter,10 to 11,0.5,1.0,80.0,86.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,11,12,remnant mass prescription,f_mix parameter,11 to 12,1.0,4.0,86.0,102.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,1,4,remnant mass prescription,PSN limit mass,1 to 4,Revised,Strong,50.0,61.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,2,5,remnant mass prescription,PSN limit mass,2 to 5,Revised,Strong,43.0,52.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,3,6,remnant mass prescription,PSN limit mass,3 to 6,Revised,Strong,46.0,58.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,7,10,remnant mass prescription,PSN limit mass,7 to 10,Revised,Strong,68.0,80.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,8,11,remnant mass prescription,PSN limit mass,8 to 11,Revised,Strong,75.0,86.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,9,12,remnant mass prescription,PSN limit mass,9 to 12,Revised,Strong,87.0,102.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,1,7,other CE physics,CE treatment,1 to 7,Standard,Revised,50.0,68.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,2,8,other CE physics,CE treatment,2 to 8,Standard,Revised,43.0,75.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,3,9,other CE physics,CE treatment,3 to 9,Standard,Revised,46.0,87.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,4,10,other CE physics,CE treatment,4 to 10,Standard,Revised,61.0,80.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,5,11,other CE physics,CE treatment,5 to 11,Standard,Revised,52.0,86.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,6,12,other CE physics,CE treatment,6 to 12,Standard,Revised,58.0,102.0,,BH-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,1,2,remnant mass prescription,f_mix parameter,1 to 2,0.5,1.0,10.0,21.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,2,3,remnant mass prescription,f_mix parameter,2 to 3,1.0,4.0,21.0,23.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,4,5,remnant mass prescription,f_mix parameter,4 to 5,0.5,1.0,11.0,26.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,5,6,remnant mass prescription,f_mix parameter,5 to 6,1.0,4.0,26.0,27.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,7,8,remnant mass prescription,f_mix parameter,7 to 8,0.5,1.0,4.0,5.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,8,9,remnant mass prescription,f_mix parameter,8 to 9,1.0,4.0,5.0,6.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,10,11,remnant mass prescription,f_mix parameter,10 to 11,0.5,1.0,5.0,6.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,11,12,remnant mass prescription,f_mix parameter,11 to 12,1.0,4.0,6.0,7.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,1,4,remnant mass prescription,PSN limit mass,1 to 4,Revised,Strong,10.0,11.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,2,5,remnant mass prescription,PSN limit mass,2 to 5,Revised,Strong,21.0,26.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,3,6,remnant mass prescription,PSN limit mass,3 to 6,Revised,Strong,23.0,27.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,7,10,remnant mass prescription,PSN limit mass,7 to 10,Revised,Strong,4.0,5.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,8,11,remnant mass prescription,PSN limit mass,8 to 11,Revised,Strong,5.0,6.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,9,12,remnant mass prescription,PSN limit mass,9 to 12,Revised,Strong,6.0,7.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,1,7,other CE physics,CE treatment,1 to 7,Standard,Revised,10.0,4.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,2,8,other CE physics,CE treatment,2 to 8,Standard,Revised,21.0,5.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,3,9,other CE physics,CE treatment,3 to 9,Standard,Revised,23.0,6.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,4,10,other CE physics,CE treatment,4 to 10,Standard,Revised,11.0,5.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,5,11,other CE physics,CE treatment,5 to 11,Standard,Revised,26.0,6.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,6,12,other CE physics,CE treatment,6 to 12,Standard,Revised,27.0,7.0,,NS-BH
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,1,2,remnant mass prescription,f_mix parameter,1 to 2,0.5,1.0,129.0,119.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,2,3,remnant mass prescription,f_mix parameter,2 to 3,1.0,4.0,119.0,117.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,4,5,remnant mass prescription,f_mix parameter,4 to 5,0.5,1.0,155.0,134.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,5,6,remnant mass prescription,f_mix parameter,5 to 6,1.0,4.0,134.0,143.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,7,8,remnant mass prescription,f_mix parameter,7 to 8,0.5,1.0,124.0,116.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,8,9,remnant mass prescription,f_mix parameter,8 to 9,1.0,4.0,116.0,122.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,10,11,remnant mass prescription,f_mix parameter,10 to 11,0.5,1.0,154.0,138.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,11,12,remnant mass prescription,f_mix parameter,11 to 12,1.0,4.0,138.0,144.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,1,4,remnant mass prescription,PSN limit mass,1 to 4,Revised,Strong,129.0,155.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,2,5,remnant mass prescription,PSN limit mass,2 to 5,Revised,Strong,119.0,134.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,3,6,remnant mass prescription,PSN limit mass,3 to 6,Revised,Strong,117.0,143.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,7,10,remnant mass prescription,PSN limit mass,7 to 10,Revised,Strong,124.0,154.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,8,11,remnant mass prescription,PSN limit mass,8 to 11,Revised,Strong,116.0,138.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,9,12,remnant mass prescription,PSN limit mass,9 to 12,Revised,Strong,122.0,144.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,1,7,other CE physics,CE treatment,1 to 7,Standard,Revised,129.0,124.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,2,8,other CE physics,CE treatment,2 to 8,Standard,Revised,119.0,116.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,3,9,other CE physics,CE treatment,3 to 9,Standard,Revised,117.0,122.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,4,10,other CE physics,CE treatment,4 to 10,Standard,Revised,155.0,154.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,5,11,other CE physics,CE treatment,5 to 11,Standard,Revised,134.0,138.0,,NS-NS
+Olejak_2022_Startrack,Olejak et al. (2022),StarTrack,6,12,other CE physics,CE treatment,6 to 12,Standard,Revised,143.0,144.0,,NS-NS
 Neijssel_2019_COMPAS,Neijssel et al. (2019),COMPAS,Neijssel_pess_fiducial,Neijssel_opt_preferred,CE optimistic/pessimistic,CE_pessimistic,Neijssel_pess_fiducial to Neijssel_opt_preferred,pessimistic,optimistic,49,190.85,7,BH-BH
 Neijssel_2019_COMPAS,Neijssel et al. (2019),COMPAS,Neijssel_pess_Madau_Ma_Panter,Neijssel_opt_Madau_Ma_Panter,CE optimistic/pessimistic,CE_pessimistic,Neijssel_pess_Madau_Ma_Panter to Neijssel_opt_Madau_Ma_Panter,pessimistic,optimistic,63.07,291.23,7,BH-BH
 Neijssel_2019_COMPAS,Neijssel et al. (2019),COMPAS,Neijssel_pess_Madau_Ma_FurlSingle,Neijssel_opt_Madau_Ma_FurlSingle,CE optimistic/pessimistic,CE_pessimistic,Neijssel_pess_Madau_Ma_FurlSingle to Neijssel_opt_Madau_Ma_FurlSingle,pessimistic,optimistic,158.56,408.74,7,BH-BH
@@ -328,38 +328,38 @@ Boesky_2024_COMPAS,Boesky et al. (2024),COMPAS,Boesky_sigma_265_RMP_R,Boesky_sig
 Boesky_2024_COMPAS,Boesky et al. (2024),COMPAS,Boesky_sigma_750_RMP_D,Boesky_sigma_750_RMP_R,remnant mass prescription,supernova_engine,Boesky_sigma_750_RMP_D to Boesky_sigma_750_RMP_R,Delayed,Rapid,69.4469,49.36769,12,NS-NS
 Boesky_2024_COMPAS,Boesky et al. (2024),COMPAS,Boesky_sigma_750_RMP_D,Boesky_sigma_750_RMP_M,remnant mass prescription,supernova_engine,Boesky_sigma_750_RMP_D to Boesky_sigma_750_RMP_M,Delayed,Müller+Mandel,69.4469,53.14658,12,NS-NS
 Boesky_2024_COMPAS,Boesky et al. (2024),COMPAS,Boesky_sigma_750_RMP_R,Boesky_sigma_750_RMP_M,remnant mass prescription,supernova_engine,Boesky_sigma_750_RMP_R to Boesky_sigma_750_RMP_M,Rapid,Müller+Mandel,49.36769,53.14658,12,NS-NS
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,beta 0.3,beta 0.7,mass transfer efficiency,beta_MT,beta 0.3 to beta 0.7,0.3,0.7,23.4,26.4,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,beta 0.3 IT,beta 0.7 IT,mass transfer efficiency,beta_MT,beta 0.3 IT to beta 0.7 IT,0.3,0.7,19.1,21,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-3-gamma1,DT22-beta0-7-gamma1,mass transfer efficiency,beta_MT,beta0-3-gamma1 to beta0-7-gamma1,0.3,0.7,33.4,30.2,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-3-gamma1-IT,DT22-beta0-7-gamma1-IT,mass transfer efficiency,beta_MT,beta0-3-gamma1-IT to beta0-7-gamma1-IT,0.3,0.7,47.8,28,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,"beta 0.3, zeta 7.5","beta 0.7, zeta 7.5",mass transfer efficiency,beta_MT,"beta 0.3, zeta 7.5 to beta 0.7, zeta 7.5",0.3,0.7,67.3,100.9,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-3-zeta7-5-IT,DT22-beta0-7-zeta7-5-IT,mass transfer efficiency,beta_MT,beta0-3-zeta7-5-IT to beta0-7-zeta7-5-IT,0.3,0.7,59.5,88.3,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-3-gamma1-zeta7-5,DT22-beta0-7-gamma1-zeta7-5,mass transfer efficiency,beta_MT,beta0-3-gamma1-zeta7-5 to beta0-7-gamma1-zeta7-5,0.3,0.7,70.3,93.1,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-3-gamma1-zeta7-5-IT,DT22-beta0-7-gamma1-zeta7-5-IT,mass transfer efficiency,beta_MT,beta0-3-gamma1-zeta7-5-IT to beta0-7-gamma1-zeta7-5-IT,0.3,0.7,89.6,101.7,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,beta 0.3,"beta 0.3, zeta 7.5",mass transfer stability,zeta_stability,"beta 0.3 to beta 0.3, zeta 7.5",4,7.5,23.4,67.3,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,beta 0.3 IT,DT22-beta0-3-zeta7-5-IT,mass transfer stability,zeta_stability,beta 0.3 IT to beta0-3-zeta7-5-IT,4,7.5,19.1,59.5,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-3-gamma1,DT22-beta0-3-gamma1-zeta7-5,mass transfer stability,zeta_stability,beta0-3-gamma1 to beta0-3-gamma1-zeta7-5,4,7.5,33.4,70.3,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-3-gamma1-IT,DT22-beta0-3-gamma1-zeta7-5-IT,mass transfer stability,zeta_stability,beta0-3-gamma1-IT to beta0-3-gamma1-zeta7-5-IT,4,7.5,47.8,89.6,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,beta 0.7,"beta 0.7, zeta 7.5",mass transfer stability,zeta_stability,"beta 0.7 to beta 0.7, zeta 7.5",4,7.5,26.4,100.9,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,beta 0.7 IT,DT22-beta0-7-zeta7-5-IT,mass transfer stability,zeta_stability,beta 0.7 IT to beta0-7-zeta7-5-IT,4,7.5,21,88.3,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-7-gamma1,DT22-beta0-7-gamma1-zeta7-5,mass transfer stability,zeta_stability,beta0-7-gamma1 to beta0-7-gamma1-zeta7-5,4,7.5,30.2,93.1,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-7-gamma1-IT,DT22-beta0-7-gamma1-zeta7-5-IT,mass transfer stability,zeta_stability,beta0-7-gamma1-IT to beta0-7-gamma1-zeta7-5-IT,4,7.5,28,101.7,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,beta 0.3,DT22-beta0-3-gamma1,angular momentum,gamma_AM,beta 0.3 to beta0-3-gamma1,2.5,1,23.4,33.4,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,beta 0.3 IT,DT22-beta0-3-gamma1-IT,angular momentum,gamma_AM,beta 0.3 IT to beta0-3-gamma1-IT,2.5,1,19.1,47.8,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,"beta 0.3, zeta 7.5",DT22-beta0-3-gamma1-zeta7-5,angular momentum,gamma_AM,"beta 0.3, zeta 7.5 to beta0-3-gamma1-zeta7-5",2.5,1,67.3,70.3,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-3-zeta7-5-IT,DT22-beta0-3-gamma1-zeta7-5-IT,angular momentum,gamma_AM,beta0-3-zeta7-5-IT to beta0-3-gamma1-zeta7-5-IT,2.5,1,59.5,89.6,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,beta 0.7,DT22-beta0-7-gamma1,angular momentum,gamma_AM,beta 0.7 to beta0-7-gamma1,2.5,1,26.4,30.2,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,beta 0.7 IT,DT22-beta0-7-gamma1-IT,angular momentum,gamma_AM,beta 0.7 IT to beta0-7-gamma1-IT,2.5,1,21,28,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,"beta 0.7, zeta 7.5",DT22-beta0-7-gamma1-zeta7-5,angular momentum,gamma_AM,"beta 0.7, zeta 7.5 to beta0-7-gamma1-zeta7-5",2.5,1,100.9,93.1,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-7-zeta7-5-IT,DT22-beta0-7-gamma1-zeta7-5-IT,angular momentum,gamma_AM,beta0-7-zeta7-5-IT to beta0-7-gamma1-zeta7-5-IT,2.5,1,88.3,101.7,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,beta 0.3,beta 0.3 IT,convective envelope criteria,$T_{eff}$,beta 0.3 to beta 0.3 IT,Kelvin (K),implicit T (IT),23.4,19.1,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-3-gamma1,DT22-beta0-3-gamma1-IT,convective envelope criteria,$T_{eff}$,beta0-3-gamma1 to beta0-3-gamma1-IT,Kelvin (K),implicit T (IT),33.4,47.8,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,"beta 0.3, zeta 7.5",DT22-beta0-3-zeta7-5-IT,convective envelope criteria,$T_{eff}$,"beta 0.3, zeta 7.5 to beta0-3-zeta7-5-IT",Kelvin (K),implicit T (IT),67.3,59.5,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-3-gamma1-zeta7-5,DT22-beta0-3-gamma1-zeta7-5-IT,convective envelope criteria,$T_{eff}$,beta0-3-gamma1-zeta7-5 to beta0-3-gamma1-zeta7-5-IT,Kelvin (K),implicit T (IT),70.3,89.6,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,beta 0.7,beta 0.7 IT,convective envelope criteria,$T_{eff}$,beta 0.7 to beta 0.7 IT,Kelvin (K),implicit T (IT),26.4,21,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-7-gamma1,DT22-beta0-7-gamma1-IT,convective envelope criteria,$T_{eff}$,beta0-7-gamma1 to beta0-7-gamma1-IT,Kelvin (K),implicit T (IT),30.2,28,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,"beta 0.7, zeta 7.5",DT22-beta0-7-zeta7-5-IT,convective envelope criteria,$T_{eff}$,"beta 0.7, zeta 7.5 to beta0-7-zeta7-5-IT",Kelvin (K),implicit T (IT),100.9,88.3,14,BH-BH
-Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2022),SeBa,DT22-beta0-7-gamma1-zeta7-5,DT22-beta0-7-gamma1-zeta7-5-IT,convective envelope criteria,$T_{eff}$,beta0-7-gamma1-zeta7-5 to beta0-7-gamma1-zeta7-5-IT,Kelvin (K),implicit T (IT),93.1,101.7,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,beta 0.3,beta 0.7,mass transfer efficiency,beta_MT,beta 0.3 to beta 0.7,0.3,0.7,23.4,26.4,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,beta 0.3 IT,beta 0.7 IT,mass transfer efficiency,beta_MT,beta 0.3 IT to beta 0.7 IT,0.3,0.7,19.1,21,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-3-gamma1,DT22-beta0-7-gamma1,mass transfer efficiency,beta_MT,beta0-3-gamma1 to beta0-7-gamma1,0.3,0.7,33.4,30.2,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-3-gamma1-IT,DT22-beta0-7-gamma1-IT,mass transfer efficiency,beta_MT,beta0-3-gamma1-IT to beta0-7-gamma1-IT,0.3,0.7,47.8,28,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,"beta 0.3, zeta 7.5","beta 0.7, zeta 7.5",mass transfer efficiency,beta_MT,"beta 0.3, zeta 7.5 to beta 0.7, zeta 7.5",0.3,0.7,67.3,100.9,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-3-zeta7-5-IT,DT22-beta0-7-zeta7-5-IT,mass transfer efficiency,beta_MT,beta0-3-zeta7-5-IT to beta0-7-zeta7-5-IT,0.3,0.7,59.5,88.3,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-3-gamma1-zeta7-5,DT22-beta0-7-gamma1-zeta7-5,mass transfer efficiency,beta_MT,beta0-3-gamma1-zeta7-5 to beta0-7-gamma1-zeta7-5,0.3,0.7,70.3,93.1,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-3-gamma1-zeta7-5-IT,DT22-beta0-7-gamma1-zeta7-5-IT,mass transfer efficiency,beta_MT,beta0-3-gamma1-zeta7-5-IT to beta0-7-gamma1-zeta7-5-IT,0.3,0.7,89.6,101.7,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,beta 0.3,"beta 0.3, zeta 7.5",mass transfer stability,zeta_stability,"beta 0.3 to beta 0.3, zeta 7.5",4,7.5,23.4,67.3,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,beta 0.3 IT,DT22-beta0-3-zeta7-5-IT,mass transfer stability,zeta_stability,beta 0.3 IT to beta0-3-zeta7-5-IT,4,7.5,19.1,59.5,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-3-gamma1,DT22-beta0-3-gamma1-zeta7-5,mass transfer stability,zeta_stability,beta0-3-gamma1 to beta0-3-gamma1-zeta7-5,4,7.5,33.4,70.3,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-3-gamma1-IT,DT22-beta0-3-gamma1-zeta7-5-IT,mass transfer stability,zeta_stability,beta0-3-gamma1-IT to beta0-3-gamma1-zeta7-5-IT,4,7.5,47.8,89.6,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,beta 0.7,"beta 0.7, zeta 7.5",mass transfer stability,zeta_stability,"beta 0.7 to beta 0.7, zeta 7.5",4,7.5,26.4,100.9,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,beta 0.7 IT,DT22-beta0-7-zeta7-5-IT,mass transfer stability,zeta_stability,beta 0.7 IT to beta0-7-zeta7-5-IT,4,7.5,21,88.3,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-7-gamma1,DT22-beta0-7-gamma1-zeta7-5,mass transfer stability,zeta_stability,beta0-7-gamma1 to beta0-7-gamma1-zeta7-5,4,7.5,30.2,93.1,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-7-gamma1-IT,DT22-beta0-7-gamma1-zeta7-5-IT,mass transfer stability,zeta_stability,beta0-7-gamma1-IT to beta0-7-gamma1-zeta7-5-IT,4,7.5,28,101.7,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,beta 0.3,DT22-beta0-3-gamma1,angular momentum,gamma_AM,beta 0.3 to beta0-3-gamma1,2.5,1,23.4,33.4,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,beta 0.3 IT,DT22-beta0-3-gamma1-IT,angular momentum,gamma_AM,beta 0.3 IT to beta0-3-gamma1-IT,2.5,1,19.1,47.8,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,"beta 0.3, zeta 7.5",DT22-beta0-3-gamma1-zeta7-5,angular momentum,gamma_AM,"beta 0.3, zeta 7.5 to beta0-3-gamma1-zeta7-5",2.5,1,67.3,70.3,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-3-zeta7-5-IT,DT22-beta0-3-gamma1-zeta7-5-IT,angular momentum,gamma_AM,beta0-3-zeta7-5-IT to beta0-3-gamma1-zeta7-5-IT,2.5,1,59.5,89.6,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,beta 0.7,DT22-beta0-7-gamma1,angular momentum,gamma_AM,beta 0.7 to beta0-7-gamma1,2.5,1,26.4,30.2,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,beta 0.7 IT,DT22-beta0-7-gamma1-IT,angular momentum,gamma_AM,beta 0.7 IT to beta0-7-gamma1-IT,2.5,1,21,28,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,"beta 0.7, zeta 7.5",DT22-beta0-7-gamma1-zeta7-5,angular momentum,gamma_AM,"beta 0.7, zeta 7.5 to beta0-7-gamma1-zeta7-5",2.5,1,100.9,93.1,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-7-zeta7-5-IT,DT22-beta0-7-gamma1-zeta7-5-IT,angular momentum,gamma_AM,beta0-7-zeta7-5-IT to beta0-7-gamma1-zeta7-5-IT,2.5,1,88.3,101.7,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,beta 0.3,beta 0.3 IT,convective envelope criteria,$T_{eff}$,beta 0.3 to beta 0.3 IT,Kelvin (K),implicit T (IT),23.4,19.1,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-3-gamma1,DT22-beta0-3-gamma1-IT,convective envelope criteria,$T_{eff}$,beta0-3-gamma1 to beta0-3-gamma1-IT,Kelvin (K),implicit T (IT),33.4,47.8,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,"beta 0.3, zeta 7.5",DT22-beta0-3-zeta7-5-IT,convective envelope criteria,$T_{eff}$,"beta 0.3, zeta 7.5 to beta0-3-zeta7-5-IT",Kelvin (K),implicit T (IT),67.3,59.5,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-3-gamma1-zeta7-5,DT22-beta0-3-gamma1-zeta7-5-IT,convective envelope criteria,$T_{eff}$,beta0-3-gamma1-zeta7-5 to beta0-3-gamma1-zeta7-5-IT,Kelvin (K),implicit T (IT),70.3,89.6,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,beta 0.7,beta 0.7 IT,convective envelope criteria,$T_{eff}$,beta 0.7 to beta 0.7 IT,Kelvin (K),implicit T (IT),26.4,21,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-7-gamma1,DT22-beta0-7-gamma1-IT,convective envelope criteria,$T_{eff}$,beta0-7-gamma1 to beta0-7-gamma1-IT,Kelvin (K),implicit T (IT),30.2,28,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,"beta 0.7, zeta 7.5",DT22-beta0-7-zeta7-5-IT,convective envelope criteria,$T_{eff}$,"beta 0.7, zeta 7.5 to beta0-7-zeta7-5-IT",Kelvin (K),implicit T (IT),100.9,88.3,14,BH-BH
+Dorozsmai_2022_SeBa,Dorozsmai and Toonen (2024),SeBa,DT22-beta0-7-gamma1-zeta7-5,DT22-beta0-7-gamma1-zeta7-5-IT,convective envelope criteria,$T_{eff}$,beta0-7-gamma1-zeta7-5 to beta0-7-gamma1-zeta7-5-IT,Kelvin (K),implicit T (IT),93.1,101.7,14,BH-BH
 vanSon_2022_SMT_COMPAS,van Son (2022) SMT only,COMPAS,vanSon_f_core_0.27,vanSon_f_core_0.31,core mass fraction,f_core,vanSon_f_core_0.27 to vanSon_f_core_0.31,0.27,0.31,3.5,10,16,BH-BH
 vanSon_2022_SMT_COMPAS,van Son (2022) SMT only,COMPAS,vanSon_f_core_0.31,vanSon_f_core_0.34_fiducial,core mass fraction,f_core,vanSon_f_core_0.31 to vanSon_f_core_0.34_fiducial,0.31,0.34,10,25.8,16,BH-BH
 vanSon_2022_SMT_COMPAS,van Son (2022) SMT only,COMPAS,vanSon_f_core_0.34_fiducial,vanSon_f_core_0.374,core mass fraction,f_core,vanSon_f_core_0.34_fiducial to vanSon_f_core_0.374,0.34,0.374,25.8,53.9,16,BH-BH
@@ -841,13 +841,13 @@ Srinivasan_2023_COSMIC,Srinivasan et al. (2023),COSMIC,S23-M39-KK04_Ma16,S23-M39
 Rauf_2024_COMPAS,Rauf et al. (2024),COMPAS,Rauf24-MandelMuller2020,Rauf24-Fryer2012,remnant mass prescription,RMP,Rauf24-MandelMuller2020 to Rauf24-Fryer2012,Mandel & Muller (2020) stochastic,Fryer et al. (2012) delayed,39,290,19,BH-BH
 Rauf_2024_COMPAS,Rauf et al. (2024),COMPAS,Rauf24-MandelMuller2020,Rauf24-Schneider2021,remnant mass prescription,RMP,Rauf24-MandelMuller2020 to Rauf24-Schneider2021,Mandel & Muller (2020) stochastic,Schneider et al. (2021),39,4.7,19,BH-BH
 Rauf_2024_COMPAS,Rauf et al. (2024),COMPAS,Rauf24-MandelMuller2020,Rauf24-MandelMuller2020-fWR0.2,stellar winds,f_WR,Rauf24-MandelMuller2020 to Rauf24-MandelMuller2020-fWR0.2,1,0.2,39,47,19,BH-BH
-Smith_2025_SEVN,Smith and Kaplinghat (2025),SEVN,S25-IMFconst-g0.5,S25-IMFconst-g0.85,delay-time distribution (DTD slope),DTD_gamma,S25-IMFconst-g0.5 to S25-IMFconst-g0.85,0.5,0.85,66,36,20,BH-BH
-Smith_2025_SEVN,Smith and Kaplinghat (2025),SEVN,S25-IMFconst-g0.85,S25-IMFconst-g1.0,delay-time distribution (DTD slope),DTD_gamma,S25-IMFconst-g0.85 to S25-IMFconst-g1.0,0.85,1,36,22,20,BH-BH
-Smith_2025_SEVN,Smith and Kaplinghat (2025),SEVN,S25-IMFrun-g0.5,S25-IMFrun-g0.85,delay-time distribution (DTD slope),DTD_gamma,S25-IMFrun-g0.5 to S25-IMFrun-g0.85,0.5,0.85,78,43,20,BH-BH
-Smith_2025_SEVN,Smith and Kaplinghat (2025),SEVN,S25-IMFrun-g0.85,S25-IMFrun-g1.0,delay-time distribution (DTD slope),DTD_gamma,S25-IMFrun-g0.85 to S25-IMFrun-g1.0,0.85,1,43,27,20,BH-BH
-Smith_2025_SEVN,Smith and Kaplinghat (2025),SEVN,S25-IMFconst-g0.5,S25-IMFrun-g0.5,initial conditions,IMF,S25-IMFconst-g0.5 to S25-IMFrun-g0.5,"constant-slope ($\alpha=2.3,\,\beta=0.0$)","running-slope ($\alpha=2.3,\,\beta=0.3$)",66,78,20,BH-BH
-Smith_2025_SEVN,Smith and Kaplinghat (2025),SEVN,S25-IMFconst-g0.85,S25-IMFrun-g0.85,initial conditions,IMF,S25-IMFconst-g0.85 to S25-IMFrun-g0.85,"constant-slope ($\alpha=2.3,\,\beta=0.0$)","running-slope ($\alpha=2.3,\,\beta=0.3$)",36,43,20,BH-BH
-Smith_2025_SEVN,Smith and Kaplinghat (2025),SEVN,S25-IMFconst-g1.0,S25-IMFrun-g1.0,initial conditions,IMF,S25-IMFconst-g1.0 to S25-IMFrun-g1.0,"constant-slope ($\alpha=2.3,\,\beta=0.0$)","running-slope ($\alpha=2.3,\,\beta=0.3$)",22,27,20,BH-BH
+SmithKaplinghat_2026_SEVN,Smith and Kaplinghat (2026),SEVN,S25-IMFconst-g0.5,S25-IMFconst-g0.85,delay-time distribution (DTD slope),DTD_gamma,S25-IMFconst-g0.5 to S25-IMFconst-g0.85,0.5,0.85,66,36,20,BH-BH
+SmithKaplinghat_2026_SEVN,Smith and Kaplinghat (2026),SEVN,S25-IMFconst-g0.85,S25-IMFconst-g1.0,delay-time distribution (DTD slope),DTD_gamma,S25-IMFconst-g0.85 to S25-IMFconst-g1.0,0.85,1,36,22,20,BH-BH
+SmithKaplinghat_2026_SEVN,Smith and Kaplinghat (2026),SEVN,S25-IMFrun-g0.5,S25-IMFrun-g0.85,delay-time distribution (DTD slope),DTD_gamma,S25-IMFrun-g0.5 to S25-IMFrun-g0.85,0.5,0.85,78,43,20,BH-BH
+SmithKaplinghat_2026_SEVN,Smith and Kaplinghat (2026),SEVN,S25-IMFrun-g0.85,S25-IMFrun-g1.0,delay-time distribution (DTD slope),DTD_gamma,S25-IMFrun-g0.85 to S25-IMFrun-g1.0,0.85,1,43,27,20,BH-BH
+SmithKaplinghat_2026_SEVN,Smith and Kaplinghat (2026),SEVN,S25-IMFconst-g0.5,S25-IMFrun-g0.5,initial conditions,IMF,S25-IMFconst-g0.5 to S25-IMFrun-g0.5,"constant-slope ($\alpha=2.3,\,\beta=0.0$)","running-slope ($\alpha=2.3,\,\beta=0.3$)",66,78,20,BH-BH
+SmithKaplinghat_2026_SEVN,Smith and Kaplinghat (2026),SEVN,S25-IMFconst-g0.85,S25-IMFrun-g0.85,initial conditions,IMF,S25-IMFconst-g0.85 to S25-IMFrun-g0.85,"constant-slope ($\alpha=2.3,\,\beta=0.0$)","running-slope ($\alpha=2.3,\,\beta=0.3$)",36,43,20,BH-BH
+SmithKaplinghat_2026_SEVN,Smith and Kaplinghat (2026),SEVN,S25-IMFconst-g1.0,S25-IMFrun-g1.0,initial conditions,IMF,S25-IMFconst-g1.0 to S25-IMFrun-g1.0,"constant-slope ($\alpha=2.3,\,\beta=0.0$)","running-slope ($\alpha=2.3,\,\beta=0.3$)",22,27,20,BH-BH
 Smith_2026_Massquerade,Smith et al. (2026),COMPAS,Smith26-COMPAS,Smith26-SEVN,population synthesis code,BPS_code,Smith26-COMPAS to Smith26-SEVN,COMPAS,SEVN,90,200,21,BH-BH
 Levina_2026_COMPAS,Levina et al. (2026),COMPAS,Levina26-TNG50-1,Levina26-TNG100-1,star formation history,SFRD_model,Levina26-TNG50-1 to Levina26-TNG100-1,TNG50-1,TNG100-1,58.92,42.91,23,BH-BH
 Levina_2026_COMPAS,Levina et al. (2026),COMPAS,Levina26-TNG100-1,Levina26-TNG300-1,star formation history,SFRD_model,Levina26-TNG100-1 to Levina26-TNG300-1,TNG100-1,TNG300-1,42.91,29.34,23,BH-BH
@@ -1438,42 +1438,42 @@ Ghodla_2021_BPASS,Ghodla et al. (2021),BPASS,Bray_FR,Bray_AN,remnant mass prescr
 Ghodla_2021_BPASS,Ghodla et al. (2021),BPASS,Bray_Standard,Bray_MCO,remnant mass prescription,remnant mass prescription,Bray_Standard to Bray_MCO,Standard,MCO,43.0,223.0,,NS-NS
 Ghodla_2021_BPASS,Ghodla et al. (2021),BPASS,Bray_MCO,Bray_FR,remnant mass prescription,remnant mass prescription,Bray_MCO to Bray_FR,MCO,FR,223.0,179.0,,NS-NS
 Ghodla_2021_BPASS,Ghodla et al. (2021),BPASS,Bray_FR,Bray_AN,remnant mass prescription,remnant mass prescription,Bray_FR to Bray_AN,FR,AN,179.0,708.0,,NS-NS
-Mapelli_2021_MOBSE,Mapelli et al. (2021),MOBSE,Mapelli_2021_A1F01,Mapelli_2021_A5F01,common envelope efficiency (alpha_CE),alpha,Mapelli_2021_A1F01 to Mapelli_2021_A5F01,1,5,18,35,,BH-BH
-Mapelli_2021_MOBSE,Mapelli et al. (2021),MOBSE,Mapelli_2021_A5F01,Mapelli_2021_A10F01,common envelope efficiency (alpha_CE),alpha,Mapelli_2021_A5F01 to Mapelli_2021_A10F01,5,10,35,6,,BH-BH
-Mapelli_2021_MOBSE,Mapelli et al. (2021),MOBSE,Mapelli_2021_A1F05,Mapelli_2021_A5F05,common envelope efficiency (alpha_CE),alpha,Mapelli_2021_A1F05 to Mapelli_2021_A5F05,1,5,36,35,,BH-BH
-Mapelli_2021_MOBSE,Mapelli et al. (2021),MOBSE,Mapelli_2021_A5F05,Mapelli_2021_A10F05,common envelope efficiency (alpha_CE),alpha,Mapelli_2021_A5F05 to Mapelli_2021_A10F05,5,10,35,20,,BH-BH
-Mapelli_2021_MOBSE,Mapelli et al. (2021),MOBSE,Mapelli_2021_A1F1,Mapelli_2021_A5F1,common envelope efficiency (alpha_CE),alpha,Mapelli_2021_A1F1 to Mapelli_2021_A5F1,1,5,35,30,,BH-BH
-Mapelli_2021_MOBSE,Mapelli et al. (2021),MOBSE,Mapelli_2021_A5F1,Mapelli_2021_A10F1,common envelope efficiency (alpha_CE),alpha,Mapelli_2021_A5F1 to Mapelli_2021_A10F1,5,10,30,19,,BH-BH
-Mapelli_2021_MOBSE,Mapelli et al. (2021),MOBSE,Mapelli_2021_A1F01,Mapelli_2021_A1F05,mass transfer efficiency,f_MT,Mapelli_2021_A1F01 to Mapelli_2021_A1F05,0.1,0.5,18,36,,BH-BH
-Mapelli_2021_MOBSE,Mapelli et al. (2021),MOBSE,Mapelli_2021_A1F05,Mapelli_2021_A1F1,mass transfer efficiency,f_MT,Mapelli_2021_A1F05 to Mapelli_2021_A1F1,0.5,1,36,35,,BH-BH
-Mapelli_2021_MOBSE,Mapelli et al. (2021),MOBSE,Mapelli_2021_A5F01,Mapelli_2021_A5F05,mass transfer efficiency,f_MT,Mapelli_2021_A5F01 to Mapelli_2021_A5F05,0.1,0.5,35,35,,BH-BH
-Mapelli_2021_MOBSE,Mapelli et al. (2021),MOBSE,Mapelli_2021_A5F05,Mapelli_2021_A5F1,mass transfer efficiency,f_MT,Mapelli_2021_A5F05 to Mapelli_2021_A5F1,0.5,1,35,30,,BH-BH
-Mapelli_2021_MOBSE,Mapelli et al. (2021),MOBSE,Mapelli_2021_A10F01,Mapelli_2021_A10F05,mass transfer efficiency,f_MT,Mapelli_2021_A10F01 to Mapelli_2021_A10F05,0.1,0.5,6,20,,BH-BH
-Mapelli_2021_MOBSE,Mapelli et al. (2021),MOBSE,Mapelli_2021_A10F05,Mapelli_2021_A10F1,mass transfer efficiency,f_MT,Mapelli_2021_A10F05 to Mapelli_2021_A10F1,0.5,1,20,19,,BH-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-SN:N20,RG21-SN:rapid,remnant mass prescription,remnant mass model,RG21-SN:N20 to RG21-SN:rapid,N20,rapid,202.51,114.18,,BH-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-SN:rapid,RG21-SN:delayed,remnant mass prescription,remnant mass model,RG21-SN:rapid to RG21-SN:delayed,rapid,delayed,114.18,70.4,,BH-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:N20,RG21-ESCN:Full-SN:rapid,remnant mass prescription,remnant mass model,RG21-ESCN:Full-SN:N20 to RG21-ESCN:Full-SN:rapid,N20,rapid,203.49,115.24,,BH-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:rapid,RG21-ESCN:Full-SN:delayed,remnant mass prescription,remnant mass model,RG21-ESCN:Full-SN:rapid to RG21-ESCN:Full-SN:delayed,rapid,delayed,115.24,69.63,,BH-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-noBHkick-SN:N20,RG21-noBHkick-SN:rapid,remnant mass prescription,remnant mass model,RG21-noBHkick-SN:N20 to RG21-noBHkick-SN:rapid,N20,rapid,202.51,160.79,,BH-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-noBHkick-SN:rapid,RG21-noBHkick-SN:delayed,remnant mass prescription,remnant mass model,RG21-noBHkick-SN:rapid to RG21-noBHkick-SN:delayed,rapid,delayed,160.79,193.67,,BH-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-SN:N20,RG21-ESCN:Full-SN:N20,natal kick,natal kick model,RG21-SN:N20 to RG21-ESCN:Full-SN:N20,standard SN,early-core SN,202.51,203.49,,BH-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:N20,RG21-noBHkick-SN:N20,natal kick,BH natal kick,RG21-ESCN:Full-SN:N20 to RG21-noBHkick-SN:N20,with BH kicks,no BH kicks,203.49,202.51,,BH-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-SN:rapid,RG21-ESCN:Full-SN:rapid,natal kick,natal kick model,RG21-SN:rapid to RG21-ESCN:Full-SN:rapid,standard SN,early-core SN,114.18,115.24,,BH-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:rapid,RG21-noBHkick-SN:rapid,natal kick,BH natal kick,RG21-ESCN:Full-SN:rapid to RG21-noBHkick-SN:rapid,with BH kicks,no BH kicks,115.24,160.79,,BH-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-SN:delayed,RG21-ESCN:Full-SN:delayed,natal kick,natal kick model,RG21-SN:delayed to RG21-ESCN:Full-SN:delayed,standard SN,early-core SN,70.4,69.63,,BH-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:delayed,RG21-noBHkick-SN:delayed,natal kick,BH natal kick,RG21-ESCN:Full-SN:delayed to RG21-noBHkick-SN:delayed,with BH kicks,no BH kicks,69.63,193.67,,BH-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-SN:N20,RG21-SN:rapid,remnant mass prescription,remnant mass model,RG21-SN:N20 to RG21-SN:rapid,N20,rapid,77.24,10.14,,NS-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-SN:rapid,RG21-SN:delayed,remnant mass prescription,remnant mass model,RG21-SN:rapid to RG21-SN:delayed,rapid,delayed,10.14,5.65,,NS-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:N20,RG21-ESCN:Full-SN:rapid,remnant mass prescription,remnant mass model,RG21-ESCN:Full-SN:N20 to RG21-ESCN:Full-SN:rapid,N20,rapid,69.35,10.71,,NS-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:rapid,RG21-ESCN:Full-SN:delayed,remnant mass prescription,remnant mass model,RG21-ESCN:Full-SN:rapid to RG21-ESCN:Full-SN:delayed,rapid,delayed,10.71,5.81,,NS-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-noBHkick-SN:N20,RG21-noBHkick-SN:rapid,remnant mass prescription,remnant mass model,RG21-noBHkick-SN:N20 to RG21-noBHkick-SN:rapid,N20,rapid,77.24,16.54,,NS-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-noBHkick-SN:rapid,RG21-noBHkick-SN:delayed,remnant mass prescription,remnant mass model,RG21-noBHkick-SN:rapid to RG21-noBHkick-SN:delayed,rapid,delayed,16.54,32.67,,NS-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-SN:N20,RG21-ESCN:Full-SN:N20,natal kick,natal kick model,RG21-SN:N20 to RG21-ESCN:Full-SN:N20,standard SN,early-core SN,77.24,69.35,,NS-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:N20,RG21-noBHkick-SN:N20,natal kick,BH natal kick,RG21-ESCN:Full-SN:N20 to RG21-noBHkick-SN:N20,with BH kicks,no BH kicks,69.35,77.24,,NS-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-SN:rapid,RG21-ESCN:Full-SN:rapid,natal kick,natal kick model,RG21-SN:rapid to RG21-ESCN:Full-SN:rapid,standard SN,early-core SN,10.14,10.71,,NS-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:rapid,RG21-noBHkick-SN:rapid,natal kick,BH natal kick,RG21-ESCN:Full-SN:rapid to RG21-noBHkick-SN:rapid,with BH kicks,no BH kicks,10.71,16.54,,NS-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-SN:delayed,RG21-ESCN:Full-SN:delayed,natal kick,natal kick model,RG21-SN:delayed to RG21-ESCN:Full-SN:delayed,standard SN,early-core SN,5.65,5.81,,NS-BH
-RomanGarza_2021_POSYDON,Roman-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:delayed,RG21-noBHkick-SN:delayed,natal kick,BH natal kick,RG21-ESCN:Full-SN:delayed to RG21-noBHkick-SN:delayed,with BH kicks,no BH kicks,5.81,32.67,,NS-BH
+Mapelli_2021_MOBSE,Mapelli et al. (2020),MOBSE,Mapelli_2021_A1F01,Mapelli_2021_A5F01,common envelope efficiency (alpha_CE),alpha,Mapelli_2021_A1F01 to Mapelli_2021_A5F01,1,5,18,35,,BH-BH
+Mapelli_2021_MOBSE,Mapelli et al. (2020),MOBSE,Mapelli_2021_A5F01,Mapelli_2021_A10F01,common envelope efficiency (alpha_CE),alpha,Mapelli_2021_A5F01 to Mapelli_2021_A10F01,5,10,35,6,,BH-BH
+Mapelli_2021_MOBSE,Mapelli et al. (2020),MOBSE,Mapelli_2021_A1F05,Mapelli_2021_A5F05,common envelope efficiency (alpha_CE),alpha,Mapelli_2021_A1F05 to Mapelli_2021_A5F05,1,5,36,35,,BH-BH
+Mapelli_2021_MOBSE,Mapelli et al. (2020),MOBSE,Mapelli_2021_A5F05,Mapelli_2021_A10F05,common envelope efficiency (alpha_CE),alpha,Mapelli_2021_A5F05 to Mapelli_2021_A10F05,5,10,35,20,,BH-BH
+Mapelli_2021_MOBSE,Mapelli et al. (2020),MOBSE,Mapelli_2021_A1F1,Mapelli_2021_A5F1,common envelope efficiency (alpha_CE),alpha,Mapelli_2021_A1F1 to Mapelli_2021_A5F1,1,5,35,30,,BH-BH
+Mapelli_2021_MOBSE,Mapelli et al. (2020),MOBSE,Mapelli_2021_A5F1,Mapelli_2021_A10F1,common envelope efficiency (alpha_CE),alpha,Mapelli_2021_A5F1 to Mapelli_2021_A10F1,5,10,30,19,,BH-BH
+Mapelli_2021_MOBSE,Mapelli et al. (2020),MOBSE,Mapelli_2021_A1F01,Mapelli_2021_A1F05,mass transfer efficiency,f_MT,Mapelli_2021_A1F01 to Mapelli_2021_A1F05,0.1,0.5,18,36,,BH-BH
+Mapelli_2021_MOBSE,Mapelli et al. (2020),MOBSE,Mapelli_2021_A1F05,Mapelli_2021_A1F1,mass transfer efficiency,f_MT,Mapelli_2021_A1F05 to Mapelli_2021_A1F1,0.5,1,36,35,,BH-BH
+Mapelli_2021_MOBSE,Mapelli et al. (2020),MOBSE,Mapelli_2021_A5F01,Mapelli_2021_A5F05,mass transfer efficiency,f_MT,Mapelli_2021_A5F01 to Mapelli_2021_A5F05,0.1,0.5,35,35,,BH-BH
+Mapelli_2021_MOBSE,Mapelli et al. (2020),MOBSE,Mapelli_2021_A5F05,Mapelli_2021_A5F1,mass transfer efficiency,f_MT,Mapelli_2021_A5F05 to Mapelli_2021_A5F1,0.5,1,35,30,,BH-BH
+Mapelli_2021_MOBSE,Mapelli et al. (2020),MOBSE,Mapelli_2021_A10F01,Mapelli_2021_A10F05,mass transfer efficiency,f_MT,Mapelli_2021_A10F01 to Mapelli_2021_A10F05,0.1,0.5,6,20,,BH-BH
+Mapelli_2021_MOBSE,Mapelli et al. (2020),MOBSE,Mapelli_2021_A10F05,Mapelli_2021_A10F1,mass transfer efficiency,f_MT,Mapelli_2021_A10F05 to Mapelli_2021_A10F1,0.5,1,20,19,,BH-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-SN:N20,RG21-SN:rapid,remnant mass prescription,remnant mass model,RG21-SN:N20 to RG21-SN:rapid,N20,rapid,202.51,114.18,,BH-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-SN:rapid,RG21-SN:delayed,remnant mass prescription,remnant mass model,RG21-SN:rapid to RG21-SN:delayed,rapid,delayed,114.18,70.4,,BH-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:N20,RG21-ESCN:Full-SN:rapid,remnant mass prescription,remnant mass model,RG21-ESCN:Full-SN:N20 to RG21-ESCN:Full-SN:rapid,N20,rapid,203.49,115.24,,BH-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:rapid,RG21-ESCN:Full-SN:delayed,remnant mass prescription,remnant mass model,RG21-ESCN:Full-SN:rapid to RG21-ESCN:Full-SN:delayed,rapid,delayed,115.24,69.63,,BH-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-noBHkick-SN:N20,RG21-noBHkick-SN:rapid,remnant mass prescription,remnant mass model,RG21-noBHkick-SN:N20 to RG21-noBHkick-SN:rapid,N20,rapid,202.51,160.79,,BH-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-noBHkick-SN:rapid,RG21-noBHkick-SN:delayed,remnant mass prescription,remnant mass model,RG21-noBHkick-SN:rapid to RG21-noBHkick-SN:delayed,rapid,delayed,160.79,193.67,,BH-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-SN:N20,RG21-ESCN:Full-SN:N20,natal kick,natal kick model,RG21-SN:N20 to RG21-ESCN:Full-SN:N20,standard SN,early-core SN,202.51,203.49,,BH-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:N20,RG21-noBHkick-SN:N20,natal kick,BH natal kick,RG21-ESCN:Full-SN:N20 to RG21-noBHkick-SN:N20,with BH kicks,no BH kicks,203.49,202.51,,BH-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-SN:rapid,RG21-ESCN:Full-SN:rapid,natal kick,natal kick model,RG21-SN:rapid to RG21-ESCN:Full-SN:rapid,standard SN,early-core SN,114.18,115.24,,BH-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:rapid,RG21-noBHkick-SN:rapid,natal kick,BH natal kick,RG21-ESCN:Full-SN:rapid to RG21-noBHkick-SN:rapid,with BH kicks,no BH kicks,115.24,160.79,,BH-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-SN:delayed,RG21-ESCN:Full-SN:delayed,natal kick,natal kick model,RG21-SN:delayed to RG21-ESCN:Full-SN:delayed,standard SN,early-core SN,70.4,69.63,,BH-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:delayed,RG21-noBHkick-SN:delayed,natal kick,BH natal kick,RG21-ESCN:Full-SN:delayed to RG21-noBHkick-SN:delayed,with BH kicks,no BH kicks,69.63,193.67,,BH-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-SN:N20,RG21-SN:rapid,remnant mass prescription,remnant mass model,RG21-SN:N20 to RG21-SN:rapid,N20,rapid,77.24,10.14,,NS-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-SN:rapid,RG21-SN:delayed,remnant mass prescription,remnant mass model,RG21-SN:rapid to RG21-SN:delayed,rapid,delayed,10.14,5.65,,NS-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:N20,RG21-ESCN:Full-SN:rapid,remnant mass prescription,remnant mass model,RG21-ESCN:Full-SN:N20 to RG21-ESCN:Full-SN:rapid,N20,rapid,69.35,10.71,,NS-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:rapid,RG21-ESCN:Full-SN:delayed,remnant mass prescription,remnant mass model,RG21-ESCN:Full-SN:rapid to RG21-ESCN:Full-SN:delayed,rapid,delayed,10.71,5.81,,NS-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-noBHkick-SN:N20,RG21-noBHkick-SN:rapid,remnant mass prescription,remnant mass model,RG21-noBHkick-SN:N20 to RG21-noBHkick-SN:rapid,N20,rapid,77.24,16.54,,NS-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-noBHkick-SN:rapid,RG21-noBHkick-SN:delayed,remnant mass prescription,remnant mass model,RG21-noBHkick-SN:rapid to RG21-noBHkick-SN:delayed,rapid,delayed,16.54,32.67,,NS-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-SN:N20,RG21-ESCN:Full-SN:N20,natal kick,natal kick model,RG21-SN:N20 to RG21-ESCN:Full-SN:N20,standard SN,early-core SN,77.24,69.35,,NS-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:N20,RG21-noBHkick-SN:N20,natal kick,BH natal kick,RG21-ESCN:Full-SN:N20 to RG21-noBHkick-SN:N20,with BH kicks,no BH kicks,69.35,77.24,,NS-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-SN:rapid,RG21-ESCN:Full-SN:rapid,natal kick,natal kick model,RG21-SN:rapid to RG21-ESCN:Full-SN:rapid,standard SN,early-core SN,10.14,10.71,,NS-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:rapid,RG21-noBHkick-SN:rapid,natal kick,BH natal kick,RG21-ESCN:Full-SN:rapid to RG21-noBHkick-SN:rapid,with BH kicks,no BH kicks,10.71,16.54,,NS-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-SN:delayed,RG21-ESCN:Full-SN:delayed,natal kick,natal kick model,RG21-SN:delayed to RG21-ESCN:Full-SN:delayed,standard SN,early-core SN,5.65,5.81,,NS-BH
+RomanGarza_2021_POSYDON,Román-Garza et al. (2021),POSYDON,RG21-ESCN:Full-SN:delayed,RG21-noBHkick-SN:delayed,natal kick,BH natal kick,RG21-ESCN:Full-SN:delayed to RG21-noBHkick-SN:delayed,with BH kicks,no BH kicks,5.81,32.67,,NS-BH
 VignaGmez_2018_COMPAS,Vigna-Gómez et al. (2018),COMPAS,VignaGomez_model01_Fiducial,VignaGomez_model02_Case_BB_unstable,mass transfer stability,case_BB,VignaGomez_model01_Fiducial to VignaGomez_model02_Case_BB_unstable,stable,unstable,132.678,281.268,,NS-NS
 VignaGmez_2018_COMPAS,Vigna-Gómez et al. (2018),COMPAS,VignaGomez_model01_Fiducial,VignaGomez_model03_Fryer_Delayed,remnant mass prescription,remnant_mass,VignaGomez_model01_Fiducial to VignaGomez_model03_Fryer_Delayed,rapid,Fryer_delayed,132.678,287.118,,NS-NS
 VignaGmez_2018_COMPAS,Vigna-Gómez et al. (2018),COMPAS,VignaGomez_model03_Fryer_Delayed,VignaGomez_model04_Muller,remnant mass prescription,remnant_mass,VignaGomez_model03_Fryer_Delayed to VignaGomez_model04_Muller,Fryer_delayed,Muller,287.118,328.185,,NS-NS
@@ -7580,46 +7580,46 @@ Mennekens_2014_Brusselscode,Mennekens and Vanbeveren (2014),Brussels,6,20,natal 
 Mennekens_2014_Brusselscode,Mennekens and Vanbeveren (2014),Brussels,14,15,natal kick,NS kick (km/s),model 14 to 15 (450 to 265),450,265,98.631,162.63,,NS-NS
 Mennekens_2014_Brusselscode,Mennekens and Vanbeveren (2014),Brussels,6,16,remnant mass prescription,Mi-Mf relation,model 6 to 16 (Brussels to Fryer),Brussels,Fryer,449.28,395.46,,NS-NS
 Mennekens_2014_Brusselscode,Mennekens and Vanbeveren (2014),Brussels,22,21,angular momentum,AM loss,model 22 to 21 (L2 to O),L2,O,29.133,423.54,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL02,natal kick,kick model,Hobbs-Maxwellian to AsymEj,Hobbs-Maxwellian,AsymEj,1.19,54.94,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL03,remnant mass prescription,SN model,Sukhbold et al. (2016) to Patton & Sukhbold (2020),Sukhbold et al. (2016),Patton & Sukhbold (2020),1.19,1.75,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL05,remnant mass prescription,SN model,Sukhbold et al. (2016) to Fryer et al. (2012) delayed,Sukhbold et al. (2016),Fryer et al. (2012) delayed,1.19,3.43,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL07,remnant mass prescription,SN model,Sukhbold et al. (2016) to Fryer et al. (2012) rapid,Sukhbold et al. (2016),Fryer et al. (2012) rapid,1.19,1.35,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL09,natal kick,kick model,Hobbs-Maxwellian to Low Maxwellian,Hobbs-Maxwellian,Low Maxwellian,1.19,359.43,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL11,common envelope efficiency (alpha_CE),alpha_CE,1 to 3,1,3,1.19,5.22,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL15,other CE physics,CE treatment,Two Phases StableMT to Two Phases Windloss,Two Phases StableMT,Two Phases Windloss,1.19,3.16,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL21,other CE physics,CE treatment,Two Phases StableMT to One Phase,Two Phases StableMT,One Phase,1.19,4.29,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL02,Chattaraj25-MODEL04,remnant mass prescription,SN model,Sukhbold et al. (2016) to Patton & Sukhbold (2020),Sukhbold et al. (2016),Patton & Sukhbold (2020),54.94,36.16,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL02,Chattaraj25-MODEL06,remnant mass prescription,SN model,Sukhbold et al. (2016) to Fryer et al. (2012) delayed,Sukhbold et al. (2016),Fryer et al. (2012) delayed,54.94,153.67,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL02,Chattaraj25-MODEL08,remnant mass prescription,SN model,Sukhbold et al. (2016) to Fryer et al. (2012) rapid,Sukhbold et al. (2016),Fryer et al. (2012) rapid,54.94,46.16,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL02,Chattaraj25-MODEL09,natal kick,kick model,AsymEj to Low Maxwellian,AsymEj,Low Maxwellian,54.94,359.43,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL02,Chattaraj25-MODEL10,core-envelope boundary (H-fraction),H-fraction,30% to 1%,30%,1%,54.94,12.33,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL02,Chattaraj25-MODEL16,other CE physics,CE treatment,Two Phases StableMT to Two Phases Windloss,Two Phases StableMT,Two Phases Windloss,54.94,135.82,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL02,Chattaraj25-MODEL22,other CE physics,CE treatment,Two Phases StableMT to One Phase,Two Phases StableMT,One Phase,54.94,276.61,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL03,Chattaraj25-MODEL04,natal kick,kick model,Hobbs-Maxwellian to AsymEj,Hobbs-Maxwellian,AsymEj,1.75,36.16,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL03,Chattaraj25-MODEL05,remnant mass prescription,SN model,Patton & Sukhbold (2020) to Fryer et al. (2012) delayed,Patton & Sukhbold (2020),Fryer et al. (2012) delayed,1.75,3.43,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL03,Chattaraj25-MODEL07,remnant mass prescription,SN model,Patton & Sukhbold (2020) to Fryer et al. (2012) rapid,Patton & Sukhbold (2020),Fryer et al. (2012) rapid,1.75,1.35,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL03,Chattaraj25-MODEL20,other CE physics,CE treatment,Two Phases StableMT to One Phase,Two Phases StableMT,One Phase,1.75,2.83,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL04,Chattaraj25-MODEL06,remnant mass prescription,SN model,Patton & Sukhbold (2020) to Fryer et al. (2012) delayed,Patton & Sukhbold (2020),Fryer et al. (2012) delayed,36.16,153.67,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL04,Chattaraj25-MODEL08,remnant mass prescription,SN model,Patton & Sukhbold (2020) to Fryer et al. (2012) rapid,Patton & Sukhbold (2020),Fryer et al. (2012) rapid,36.16,46.16,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL05,Chattaraj25-MODEL06,natal kick,kick model,Hobbs-Maxwellian to AsymEj,Hobbs-Maxwellian,AsymEj,3.43,153.67,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL05,Chattaraj25-MODEL07,remnant mass prescription,SN model,Fryer et al. (2012) delayed to Fryer et al. (2012) rapid,Fryer et al. (2012) delayed,Fryer et al. (2012) rapid,3.43,1.35,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL05,Chattaraj25-MODEL19,other CE physics,CE treatment,Two Phases StableMT to One Phase,Two Phases StableMT,One Phase,3.43,7.52,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL06,Chattaraj25-MODEL08,remnant mass prescription,SN model,Fryer et al. (2012) delayed to Fryer et al. (2012) rapid,Fryer et al. (2012) delayed,Fryer et al. (2012) rapid,153.67,46.16,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL07,Chattaraj25-MODEL08,natal kick,kick model,Hobbs-Maxwellian to AsymEj,Hobbs-Maxwellian,AsymEj,1.35,46.16,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL10,Chattaraj25-MODEL13,common envelope efficiency (alpha_CE),alpha_CE,1 to 5,1,5,12.33,700.54,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL12,Chattaraj25-MODEL17,other CE physics,CE treatment,Two Phases StableMT to Two Phases Windloss,Two Phases StableMT,Two Phases Windloss,155.85,411.65,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL12,Chattaraj25-MODEL24,other CE physics,CE treatment,Two Phases StableMT to One Phase,Two Phases StableMT,One Phase,155.85,451.65,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL13,Chattaraj25-MODEL14,natal kick,kick model,AsymEj to Linear,AsymEj,Linear,700.54,117.69,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL14,Chattaraj25-MODEL25,other CE physics,CE treatment,Two Phases StableMT to One Phase,Two Phases StableMT,One Phase,117.69,117.96,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL15,Chattaraj25-MODEL16,natal kick,kick model,Hobbs-Maxwellian to AsymEj,Hobbs-Maxwellian,AsymEj,3.16,135.82,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL15,Chattaraj25-MODEL21,other CE physics,CE treatment,Two Phases Windloss to One Phase,Two Phases Windloss,One Phase,3.16,4.29,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL16,Chattaraj25-MODEL22,other CE physics,CE treatment,Two Phases Windloss to One Phase,Two Phases Windloss,One Phase,135.82,276.61,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL17,Chattaraj25-MODEL18,natal kick,kick model,AsymEj to Linear,AsymEj,Linear,411.65,335.68,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL17,Chattaraj25-MODEL24,other CE physics,CE treatment,Two Phases Windloss to One Phase,Two Phases Windloss,One Phase,411.65,451.65,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL19,Chattaraj25-MODEL20,remnant mass prescription,SN model,Fryer et al. (2012) delayed to Patton & Sukhbold (2020),Fryer et al. (2012) delayed,Patton & Sukhbold (2020),7.52,2.83,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL19,Chattaraj25-MODEL21,remnant mass prescription,SN model,Fryer et al. (2012) delayed to Sukhbold et al. (2016),Fryer et al. (2012) delayed,Sukhbold et al. (2016),7.52,4.29,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL20,Chattaraj25-MODEL21,remnant mass prescription,SN model,Patton & Sukhbold (2020) to Sukhbold et al. (2016),Patton & Sukhbold (2020),Sukhbold et al. (2016),2.83,4.29,,NS-NS
-Chattaraj_2025_POSYDON,Chattaraj et al. (2025),POSYDON,Chattaraj25-MODEL21,Chattaraj25-MODEL22,natal kick,kick model,Hobbs-Maxwellian to AsymEj,Hobbs-Maxwellian,AsymEj,4.29,276.61,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL02,natal kick,kick model,Hobbs-Maxwellian to AsymEj,Hobbs-Maxwellian,AsymEj,1.19,54.94,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL03,remnant mass prescription,SN model,Sukhbold et al. (2016) to Patton & Sukhbold (2020),Sukhbold et al. (2016),Patton & Sukhbold (2020),1.19,1.75,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL05,remnant mass prescription,SN model,Sukhbold et al. (2016) to Fryer et al. (2012) delayed,Sukhbold et al. (2016),Fryer et al. (2012) delayed,1.19,3.43,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL07,remnant mass prescription,SN model,Sukhbold et al. (2016) to Fryer et al. (2012) rapid,Sukhbold et al. (2016),Fryer et al. (2012) rapid,1.19,1.35,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL09,natal kick,kick model,Hobbs-Maxwellian to Low Maxwellian,Hobbs-Maxwellian,Low Maxwellian,1.19,359.43,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL11,common envelope efficiency (alpha_CE),alpha_CE,1 to 3,1,3,1.19,5.22,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL15,other CE physics,CE treatment,Two Phases StableMT to Two Phases Windloss,Two Phases StableMT,Two Phases Windloss,1.19,3.16,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL01,Chattaraj25-MODEL21,other CE physics,CE treatment,Two Phases StableMT to One Phase,Two Phases StableMT,One Phase,1.19,4.29,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL02,Chattaraj25-MODEL04,remnant mass prescription,SN model,Sukhbold et al. (2016) to Patton & Sukhbold (2020),Sukhbold et al. (2016),Patton & Sukhbold (2020),54.94,36.16,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL02,Chattaraj25-MODEL06,remnant mass prescription,SN model,Sukhbold et al. (2016) to Fryer et al. (2012) delayed,Sukhbold et al. (2016),Fryer et al. (2012) delayed,54.94,153.67,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL02,Chattaraj25-MODEL08,remnant mass prescription,SN model,Sukhbold et al. (2016) to Fryer et al. (2012) rapid,Sukhbold et al. (2016),Fryer et al. (2012) rapid,54.94,46.16,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL02,Chattaraj25-MODEL09,natal kick,kick model,AsymEj to Low Maxwellian,AsymEj,Low Maxwellian,54.94,359.43,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL02,Chattaraj25-MODEL10,core-envelope boundary (H-fraction),H-fraction,30% to 1%,30%,1%,54.94,12.33,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL02,Chattaraj25-MODEL16,other CE physics,CE treatment,Two Phases StableMT to Two Phases Windloss,Two Phases StableMT,Two Phases Windloss,54.94,135.82,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL02,Chattaraj25-MODEL22,other CE physics,CE treatment,Two Phases StableMT to One Phase,Two Phases StableMT,One Phase,54.94,276.61,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL03,Chattaraj25-MODEL04,natal kick,kick model,Hobbs-Maxwellian to AsymEj,Hobbs-Maxwellian,AsymEj,1.75,36.16,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL03,Chattaraj25-MODEL05,remnant mass prescription,SN model,Patton & Sukhbold (2020) to Fryer et al. (2012) delayed,Patton & Sukhbold (2020),Fryer et al. (2012) delayed,1.75,3.43,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL03,Chattaraj25-MODEL07,remnant mass prescription,SN model,Patton & Sukhbold (2020) to Fryer et al. (2012) rapid,Patton & Sukhbold (2020),Fryer et al. (2012) rapid,1.75,1.35,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL03,Chattaraj25-MODEL20,other CE physics,CE treatment,Two Phases StableMT to One Phase,Two Phases StableMT,One Phase,1.75,2.83,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL04,Chattaraj25-MODEL06,remnant mass prescription,SN model,Patton & Sukhbold (2020) to Fryer et al. (2012) delayed,Patton & Sukhbold (2020),Fryer et al. (2012) delayed,36.16,153.67,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL04,Chattaraj25-MODEL08,remnant mass prescription,SN model,Patton & Sukhbold (2020) to Fryer et al. (2012) rapid,Patton & Sukhbold (2020),Fryer et al. (2012) rapid,36.16,46.16,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL05,Chattaraj25-MODEL06,natal kick,kick model,Hobbs-Maxwellian to AsymEj,Hobbs-Maxwellian,AsymEj,3.43,153.67,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL05,Chattaraj25-MODEL07,remnant mass prescription,SN model,Fryer et al. (2012) delayed to Fryer et al. (2012) rapid,Fryer et al. (2012) delayed,Fryer et al. (2012) rapid,3.43,1.35,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL05,Chattaraj25-MODEL19,other CE physics,CE treatment,Two Phases StableMT to One Phase,Two Phases StableMT,One Phase,3.43,7.52,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL06,Chattaraj25-MODEL08,remnant mass prescription,SN model,Fryer et al. (2012) delayed to Fryer et al. (2012) rapid,Fryer et al. (2012) delayed,Fryer et al. (2012) rapid,153.67,46.16,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL07,Chattaraj25-MODEL08,natal kick,kick model,Hobbs-Maxwellian to AsymEj,Hobbs-Maxwellian,AsymEj,1.35,46.16,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL10,Chattaraj25-MODEL13,common envelope efficiency (alpha_CE),alpha_CE,1 to 5,1,5,12.33,700.54,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL12,Chattaraj25-MODEL17,other CE physics,CE treatment,Two Phases StableMT to Two Phases Windloss,Two Phases StableMT,Two Phases Windloss,155.85,411.65,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL12,Chattaraj25-MODEL24,other CE physics,CE treatment,Two Phases StableMT to One Phase,Two Phases StableMT,One Phase,155.85,451.65,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL13,Chattaraj25-MODEL14,natal kick,kick model,AsymEj to Linear,AsymEj,Linear,700.54,117.69,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL14,Chattaraj25-MODEL25,other CE physics,CE treatment,Two Phases StableMT to One Phase,Two Phases StableMT,One Phase,117.69,117.96,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL15,Chattaraj25-MODEL16,natal kick,kick model,Hobbs-Maxwellian to AsymEj,Hobbs-Maxwellian,AsymEj,3.16,135.82,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL15,Chattaraj25-MODEL21,other CE physics,CE treatment,Two Phases Windloss to One Phase,Two Phases Windloss,One Phase,3.16,4.29,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL16,Chattaraj25-MODEL22,other CE physics,CE treatment,Two Phases Windloss to One Phase,Two Phases Windloss,One Phase,135.82,276.61,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL17,Chattaraj25-MODEL18,natal kick,kick model,AsymEj to Linear,AsymEj,Linear,411.65,335.68,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL17,Chattaraj25-MODEL24,other CE physics,CE treatment,Two Phases Windloss to One Phase,Two Phases Windloss,One Phase,411.65,451.65,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL19,Chattaraj25-MODEL20,remnant mass prescription,SN model,Fryer et al. (2012) delayed to Patton & Sukhbold (2020),Fryer et al. (2012) delayed,Patton & Sukhbold (2020),7.52,2.83,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL19,Chattaraj25-MODEL21,remnant mass prescription,SN model,Fryer et al. (2012) delayed to Sukhbold et al. (2016),Fryer et al. (2012) delayed,Sukhbold et al. (2016),7.52,4.29,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL20,Chattaraj25-MODEL21,remnant mass prescription,SN model,Patton & Sukhbold (2020) to Sukhbold et al. (2016),Patton & Sukhbold (2020),Sukhbold et al. (2016),2.83,4.29,,NS-NS
+Chattaraj_2025_POSYDON,Chattaraj (2026; solar metallicity),POSYDON,Chattaraj25-MODEL21,Chattaraj25-MODEL22,natal kick,kick model,Hobbs-Maxwellian to AsymEj,Hobbs-Maxwellian,AsymEj,4.29,276.61,,NS-NS
 vanSon_2023_COMPAS,van Son et al. (2023),COMPAS,vanSon23_Fiducial,vanSon23_Narrow_Narrow,star formation history,omega_0 (Z distribution width),fiducial to 0.70 (narrow),fiducial,0.70 (narrow),58.9,30.5,,BH-BH
 vanSon_2023_COMPAS,van Son et al. (2023),COMPAS,vanSon23_Fiducial,vanSon23_Wide_Wide,star formation history,omega_0 (Z distribution width),fiducial to 2.00 (wide),fiducial,2.00 (wide),58.9,168.1,,BH-BH
 vanSon_2023_COMPAS,van Son et al. (2023),COMPAS,vanSon23_Fiducial,vanSon23_Flat_width_Flat_width,star formation history,omega_z (width evolution),fiducial to flat (0.0),fiducial,flat (0.0),58.9,50.1,,BH-BH

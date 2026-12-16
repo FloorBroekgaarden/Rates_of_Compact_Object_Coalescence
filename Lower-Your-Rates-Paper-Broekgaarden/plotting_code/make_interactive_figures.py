@@ -21,7 +21,7 @@ import pandas as pd
 import plotly.graph_objects as go
 
 # ───────────────────────── paths & constants ──────────────────────────────
-DATA_DIR = Path("../Data_Mandel_and_Broekgaarden_2026")
+DATA_DIR = Path("../data")
 OUT_DIR = Path("../figures/interactive")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -181,7 +181,7 @@ def make_interactive_figure(dco_type, channels, order="year",
                 continue
             g = g.sort_values("rate_Gpc3yr")
             rates = g["rate_Gpc3yr"].to_numpy()
-            label = str(group["label"].iloc[0])
+            label = str(group["label"].iloc[0]).replace("$", "")  # no LaTeX in HTML
             code = str(group["code"].iloc[0]) if "code" in group else ""
 
             # hover text per point
